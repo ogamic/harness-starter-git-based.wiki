@@ -1,0 +1,1 @@
+[ogamic/harness-starter-git-based](https://github.com/ogamic/harness-starter-git-based) · [Use this template / Dùng template này](https://github.com/ogamic/harness-starter-git-based/generate) · MIT © 2026 Kevin Nguyen · [hikevin.me](https://hikevin.me)
